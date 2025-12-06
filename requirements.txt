@@ -1,0 +1,31 @@
+# Database
+psycopg2-binary==2.9.9
+SQLAlchemy==2.0.23
+
+# Scientific Computing
+numpy==1.24.3
+scipy==1.11.4
+
+# Graph Algorithms (optional, we'll implement our own)
+networkx==3.2.1
+
+# Visualization
+matplotlib==3.8.2
+plotly==5.18.0
+folium==0.15.1
+
+# Data Handling
+pandas==2.1.4
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Progress bars
+tqdm==4.66.1
+
+# Type hints
+typing-extensions==4.9.0
